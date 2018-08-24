@@ -47,6 +47,14 @@ The new OAuth 2 client id will be displayed in a banner at the top of the page a
 you have registered and click on "Launch" button. The console will ask if the app you’re launching requires a patient in context. The app requires a patient, so select yes and choose a patient. Finally, click launch and the console will redirect to the application.
 
 
+
+***
+**Note:**
+
+New launch URL: https://launch.smarthealthit.org/?auth_error=&fhir_version_1=r2&fhir_version_2=r2&iss=&launch_ehr=1&launch_url=http%3A%2F%2Flocalhost%3A3000%2Flaunch&patient=&prov_skip_auth=1&provider=&pt_skip_auth=1&public_key=&sb=&sde=&sim_ehr=1&token_lifetime=15&user_pt=
+
+***
+
 [node]: https://nodejs.org/en/
 [smart-sandbox]: https://sandbox.smarthealthit.org/#/start
 [smart-app-config]: 
